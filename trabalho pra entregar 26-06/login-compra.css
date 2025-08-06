@@ -1,0 +1,90 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  margin: 0;
+  padding: 20px;
+  color: #333;
+}
+
+header h1 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.formulario {
+  max-width: 500px;
+  background: white;
+  margin: 0 auto 40px;
+  padding: 30px 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.formulario h2 {
+  margin-top: 0;
+  margin-bottom: 15px;
+  color: #111;
+}
+
+.formulario form input {
+  width: 100%;
+  padding: 12px 15px;
+  margin-bottom: 20px;
+  border: 1.5px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+  box-sizing: border-box;
+}
+
+.botao {
+  display: inline-block;
+  background-color: #222;
+  color: white;
+  border: none;
+  padding: 14px 25px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  text-align: center;
+  text-decoration: none;
+  transition: background-color 0.3s ease;
+}
+
+.botao:hover {
+  background-color: #ffcc00;
+}
+
+.botao-voltar {
+  display: block;
+  max-width: 200px;
+  margin: 0 auto;
+}
+
+@media (max-width: 768px) {
+  body {
+    padding: 10px;
+  }
+
+  .formulario {
+    width: 90%;
+    padding: 20px 15px;
+    margin-bottom: 30px;
+  }
+
+  .botao {
+    width: 100%;
+    padding: 16px 0;
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  .formulario form input {
+    font-size: 14px;
+    padding: 10px 12px;
+  }
+
+  header h1 {
+    font-size: 24px;
+  }
+}
